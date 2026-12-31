@@ -1,0 +1,128 @@
+[
+  {
+    "name": "V1_mild_ellipse",
+    "label": "Mild elliptical core",
+    "section_outer_semiaxes_mm": [
+      6.0,
+      3.8
+    ],
+    "section_bend_semiaxes_mm": [
+      6.0,
+      3.8
+    ],
+    "volume_mm3": 12846.413252372267,
+    "mass_g": 14.773375240228107,
+    "baseline_mass_g": 15.870081839169643,
+    "fixed_face": 2,
+    "load_face": 10,
+    "valid_single_solid": true
+  },
+  {
+    "name": "V2_medium_ellipse",
+    "label": "Medium elliptical core",
+    "section_outer_semiaxes_mm": [
+      7.0,
+      3.2
+    ],
+    "section_bend_semiaxes_mm": [
+      7.0,
+      3.2
+    ],
+    "volume_mm3": 12707.290718256438,
+    "mass_g": 14.613384325994904,
+    "baseline_mass_g": 15.870081839169643,
+    "fixed_face": 2,
+    "load_face": 10,
+    "valid_single_solid": true
+  },
+  {
+    "name": "V3_deep_ellipse",
+    "label": "Deep elliptical core",
+    "section_outer_semiaxes_mm": [
+      8.0,
+      2.75
+    ],
+    "section_bend_semiaxes_mm": [
+      8.0,
+      2.75
+    ],
+    "volume_mm3": 12579.949424652676,
+    "mass_g": 14.466941838350577,
+    "baseline_mass_g": 15.870081839169643,
+    "fixed_face": 2,
+    "load_face": 10,
+    "valid_single_solid": true
+  },
+  {
+    "name": "V4_tapered_ellipse",
+    "label": "Tapered variable elliptical core",
+    "section_outer_semiaxes_mm": [
+      6.5,
+      3.4
+    ],
+    "section_bend_semiaxes_mm": [
+      7.5,
+      3.0
+    ],
+    "volume_mm3": 12680.2864217157,
+    "mass_g": 14.582329384973056,
+    "baseline_mass_g": 15.870081839169643,
+    "fixed_face": 2,
+    "load_face": 10,
+    "valid_single_solid": true
+  },
+  {
+    "name": "V5_wider_bend",
+    "label": "Material redistributed toward a wider bend",
+    "section_outer_semiaxes_mm": [
+      6.0,
+      3.5
+    ],
+    "section_bend_semiaxes_mm": [
+      5.0,
+      6.5
+    ],
+    "volume_mm3": 13573.273614306041,
+    "mass_g": 15.609264656451947,
+    "baseline_mass_g": 15.870081839169643,
+    "fixed_face": 2,
+    "load_face": 12,
+    "valid_single_solid": true
+  },
+  {
+    "name": "V6_wider_bend_deep_core",
+    "label": "Wider bend with deeper straight core",
+    "section_outer_semiaxes_mm": [
+      6.5,
+      3.1
+    ],
+    "section_bend_semiaxes_mm": [
+      5.5,
+      6.5
+    ],
+    "volume_mm3": 13749.360892486362,
+    "mass_g": 15.811765026359316,
+    "baseline_mass_g": 15.870081839169643,
+    "fixed_face": 2,
+    "load_face": 12,
+    "valid_single_solid": true
+  },
+  {
+    "name": "V7_smooth_wider_bend",
+    "label": "Smooth transition, wider bend",
+    "section_outer_semiaxes_mm": [
+      6.0,
+      3.5
+    ],
+    "section_bend_semiaxes_mm": [
+      5.0,
+      6.5
+    ],
+    "volume_mm3": 13555.587559796782,
+    "mass_g": 15.5889256937663,
+    "baseline_mass_g": 15.870081839169643,
+    "fixed_face": 2,
+    "load_face": 12,
+    "valid_single_solid": true
+  }
+]
