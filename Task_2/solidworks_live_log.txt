@@ -1,0 +1,77 @@
+C:\Users\Kaustabh\OneDrive\Desktop\ARK Tasks\Task 2\Structured_Aileron_Assembly(2).SLDASM
+HingeIndicators base translation 0, 0, 0
+RightHorn base translation 0, 0, 0
+FixedWing base translation 0, 0, 0
+CenterMount base translation 0, 0, 0
+InputAxle base translation 0, 0, 0
+LeftHorn base translation 0, 0, 0
+LeftAileron base translation 0, 0, 0
+RightAileron base translation 0, 0, 0
+LeftRod base translation 0, 0, 0
+RightRod base translation 0, 0, 0
+InputCrank base translation 0, 0, 0
+Frame 0 input 0 updated
+Frame 1 input 2 updated
+Frame 2 input 4 updated
+Frame 3 input 6 updated
+Frame 4 input 8 updated
+Frame 5 input 10 updated
+Frame 6 input 12 updated
+Frame 7 input 14 updated
+Frame 8 input 16 updated
+Frame 9 input 18 updated
+Frame 10 input 20 updated
+Frame 11 input 22 updated
+Frame 12 input 24 updated
+Frame 13 input 26 updated
+Frame 14 input 28 updated
+Frame 15 input 30 updated
+Frame 16 input 30 updated
+Frame 17 input 28 updated
+Frame 18 input 26 updated
+Frame 19 input 24 updated
+Frame 20 input 22 updated
+Frame 21 input 20 updated
+Frame 22 input 18 updated
+Frame 23 input 16 updated
+Frame 24 input 14 updated
+Frame 25 input 12 updated
+Frame 26 input 10 updated
+Frame 27 input 8 updated
+Frame 28 input 6 updated
+Frame 29 input 4 updated
+Frame 30 input 2 updated
+Frame 31 input 0 updated
+Frame 32 input -2 updated
+Frame 33 input -4 updated
+Frame 34 input -6 updated
+Frame 35 input -8 updated
+Frame 36 input -10 updated
+Frame 37 input -12 updated
+Frame 38 input -14 updated
+Frame 39 input -16 updated
+Frame 40 input -18 updated
+Frame 41 input -20 updated
+Frame 42 input -22 updated
+Frame 43 input -24 updated
+Frame 44 input -26 updated
+Frame 45 input -28 updated
+Frame 46 input -30 updated
+Frame 47 input -30 updated
+Frame 48 input -28 updated
+Frame 49 input -26 updated
+Frame 50 input -24 updated
+Frame 51 input -22 updated
+Frame 52 input -20 updated
+Frame 53 input -18 updated
+Frame 54 input -16 updated
+Frame 55 input -14 updated
+Frame 56 input -12 updated
+Frame 57 input -10 updated
+Frame 58 input -8 updated
+Frame 59 input -6 updated
+Frame 60 input -4 updated
+Frame 61 input -2 updated
+Frame 62 input 0 updated
+COMPLETE 63 frames; applied transforms checked
+Neutral positions and initial fixing restored. File not saved.

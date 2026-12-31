@@ -1,0 +1,26 @@
+# Run this macro with Aileron_Assembly.FCStd already open in FreeCAD.
+# It drives the academic CAD pose from the verified numerical linkage equation.
+import FreeCAD as App, FreeCADGui as Gui, Part, sys, time
+from pathlib import Path
+
+D=App.ActiveDocument
+if D is None or not D.getObject('LeftAileron'):
+    raise RuntimeError('Open Aileron_Assembly.FCStd first.')
+root=Path(D.FileName).parent;sys.path.insert(0,str(root))
+from kinematics import angle,pin_in,pin_out,H
+V=App.Vector
+neutral={n:D.getObject(n).Shape.copy() for n in ('LeftAileron','RightAileron','LeftHorn','RightHorn','InputCrank')}
+colors={'FixedWing':(.34,.48,.61),'CenterMount':(.28,.31,.36),'InputAxle':(.74,.75,.77),'HingeIndicators':(.72,.73,.76),'LeftAileron':(.13,.64,.72),'RightAileron':(.13,.64,.72),'LeftHorn':(.96,.67,.17),'RightHorn':(.96,.67,.17),'InputCrank':(.96,.67,.17),'LeftRod':(.87,.36,.18),'RightRod':(.87,.36,.18)}
+for name,c in colors.items():D.getObject(name).ViewObject.ShapeColor=c
+def turn(shape,p,a):
+    s=shape.copy();s.rotate(V(*p),V(1,0,0),a);return s
+def rod(p,q):
+    p,q=V(*p),V(*q);d=q-p;return Part.makeCylinder(5,d.Length,p,d.normalize())
+Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll()
+for t in list(range(0,31,2))+list(range(30,-31,-2))+list(range(-30,1,2)):
+    a,b=angle(1,t),angle(-1,t)
+    for n,deg in (('LeftAileron',a),('LeftHorn',a),('RightAileron',b),('RightHorn',b)):
+        D.getObject(n).Shape=turn(neutral[n],(0,750,H),deg)
+    D.InputCrank.Shape=turn(neutral['InputCrank'],(0,600,-200),t)
+    D.LeftRod.Shape=rod(pin_in(1,t),pin_out(1,a));D.RightRod.Shape=rod(pin_in(-1,t),pin_out(-1,b));D.recompute();Gui.updateGui();time.sleep(.06)
+
