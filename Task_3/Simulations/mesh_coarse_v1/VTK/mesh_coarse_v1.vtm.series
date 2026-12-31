@@ -1,0 +1,6 @@
+{
+  "file-series-version" : "1.0",
+  "files" : [
+    { "name" : "mesh_coarse_v1_2000.vtm", "time" : 2000 }
+  ]
+}

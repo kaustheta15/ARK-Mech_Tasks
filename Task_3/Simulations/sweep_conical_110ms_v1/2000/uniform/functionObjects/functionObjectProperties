@@ -1,0 +1,36 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2606                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       dictionary;
+    location    "2000/uniform/functionObjects";
+    object      functionObjectProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+cdf7e925f5746741c316f5fbcf39ad0dfca90775
+{
+    surfaceForces
+    {
+        vector
+        {
+            pressureForce   ( 0.0098717357 -0.039524561 -2.9560898e-19 );
+            viscousForce    ( 0.013589546 0.0032837303 -5.2911981e-17 );
+            internalForce   ( 0 0 0 );
+            pressureMoment  ( -6.1952589e-21 3.4169652e-20 0.015276415 );
+            viscousMoment   ( -1.9086188e-18 7.641748600000001e-18 -1.6351068e-05 );
+            internalMoment  ( 0 0 0 );
+        }
+    }
+}
+
+
+// ************************************************************************* //

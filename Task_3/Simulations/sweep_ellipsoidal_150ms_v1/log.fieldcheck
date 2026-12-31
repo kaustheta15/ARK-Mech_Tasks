@@ -1,0 +1,5 @@
+p: 54900 cells; max absolute change=10.57; RMS change=0.86535272
+T: 54900 cells; max absolute change=0.11634; RMS change=0.015786371
+U: 54900 cells; max absolute change=0.28045015; RMS change=0.041145091
+  max |Uz| at 2000: 0.21177304 m/s
+Field-change diagnostic only; no mesh independence or performance validation implied.

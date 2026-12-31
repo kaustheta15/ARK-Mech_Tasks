@@ -1,0 +1,20 @@
+{
+  "case": "V2_medium_ellipse_2mm",
+  "cad_volume_mm3": 12707.290718256438,
+  "mass_g": 14.613384325994904,
+  "nodes": 15637,
+  "quadratic_tets": 8739,
+  "fixed_nodes": 145,
+  "loaded_nodes": 235,
+  "load_area_mm2": 157.07736340059438,
+  "expected_area_mm2": 157.07963267948966,
+  "summed_force_N": 100.0,
+  "chordal_volume_mm3": 12452.440844127905,
+  "material": "Ensinger TECAMID 66 natural, representative grade",
+  "modulus_MPa": 3500,
+  "poisson_ratio": 0.39,
+  "poisson_assumption": true,
+  "density_kg_m3": 1150,
+  "nominal_yield_MPa": 84,
+  "nonlinear_geometry": true
+}

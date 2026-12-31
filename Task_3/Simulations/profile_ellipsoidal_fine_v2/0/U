@@ -1,0 +1,49 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volVectorField;
+    object U;
+}
+
+dimensions [0 1 -1 0 0 0 0];
+internalField uniform (73.0367347 0 0);
+boundaryField
+{
+    inlet
+    {
+        type fixedValue; value uniform (73.0367347 0 0);
+    }
+    outlet
+    {
+        type pressureInletOutletVelocity; value uniform (73.0367347 0 0);
+    }
+    farfield
+    {
+        type fixedValue; value uniform (73.0367347 0 0);
+    }
+    nose
+    {
+        type noSlip;
+    }
+    afterbody
+    {
+        type noSlip;
+    }
+    base
+    {
+        type noSlip;
+    }
+    wedgeMinus
+    {
+        type wedge;
+    }
+    wedgePlus
+    {
+        type wedge;
+    }
+    axis
+    {
+        type empty;
+    }
+}

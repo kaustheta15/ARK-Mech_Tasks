@@ -1,0 +1,49 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    object omega;
+}
+
+dimensions [0 0 -1 0 0 0 0];
+internalField uniform 233.30729090018212;
+boundaryField
+{
+    inlet
+    {
+        type fixedValue; value uniform 233.30729090018212;
+    }
+    outlet
+    {
+        type inletOutlet; inletValue uniform 233.30729090018212; value uniform 233.30729090018212;
+    }
+    farfield
+    {
+        type fixedValue; value uniform 233.30729090018212;
+    }
+    nose
+    {
+        type omegaWallFunction; value uniform 233.30729090018212;
+    }
+    afterbody
+    {
+        type omegaWallFunction; value uniform 233.30729090018212;
+    }
+    base
+    {
+        type omegaWallFunction; value uniform 233.30729090018212;
+    }
+    wedgeMinus
+    {
+        type wedge;
+    }
+    wedgePlus
+    {
+        type wedge;
+    }
+    axis
+    {
+        type empty;
+    }
+}

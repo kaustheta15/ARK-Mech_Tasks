@@ -1,0 +1,22 @@
+<?xml version='1.0'?>
+<!-- time='2000' -->
+<VTKFile type='vtkMultiBlockDataSet' version='1.0' byte_order='LittleEndian' header_type='UInt64'>
+  <vtkMultiBlockDataSet>
+    <DataSet name='internal' file='diagnostic.zT7URd_2000/internal.vtu' />
+    <Block name='boundary'>
+      <DataSet name='inlet' file='diagnostic.zT7URd_2000/boundary/inlet.vtp' />
+      <DataSet name='outlet' file='diagnostic.zT7URd_2000/boundary/outlet.vtp' />
+      <DataSet name='farfield' file='diagnostic.zT7URd_2000/boundary/farfield.vtp' />
+      <DataSet name='nose' file='diagnostic.zT7URd_2000/boundary/nose.vtp' />
+      <DataSet name='afterbody' file='diagnostic.zT7URd_2000/boundary/afterbody.vtp' />
+      <DataSet name='base' file='diagnostic.zT7URd_2000/boundary/base.vtp' />
+      <DataSet name='wedgeMinus' file='diagnostic.zT7URd_2000/boundary/wedgeMinus.vtp' />
+      <DataSet name='wedgePlus' file='diagnostic.zT7URd_2000/boundary/wedgePlus.vtp' />
+    </Block>
+  </vtkMultiBlockDataSet>
+  <FieldData>
+    <DataArray type='Float32' Name='TimeValue' NumberOfTuples='1' format='ascii'>
+2000
+    </DataArray>
+  </FieldData>
+</VTKFile>

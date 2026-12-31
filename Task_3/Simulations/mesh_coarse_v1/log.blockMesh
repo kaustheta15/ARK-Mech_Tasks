@@ -1,0 +1,107 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2606                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _481094f-20260618 OPENFOAM=2606 version=2606
+Arch   : "LSB;label=32;scalar=64"
+Exec   : blockMesh
+Date   : Dec 27 2026
+Time   : 16:58:38
+Host   : ROG-Strix-G16
+PID    : 1770
+I/O    : uncollated
+Case   : /home/kaustabh/ARK_CFD/mesh_coarse_v1
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+
+--> FOAM Warning : allowSystemOperations : Allowing user-supplied system call operations.
+                   This can be a security risk if running untrusted cases
+                   through e.g. 'coded' on-the-fly-compilation functionality.
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Creating block mesh from "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+
+Creating topology patches - from boundary section
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 4
+		Number of boundary faces : 22
+		Number of defined boundary faces : 22
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+
+Detected collapsed blocks - using merge points instead of merge topology
+
+Creating block offsets
+Creating merge list (geometric search)...
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale (1 1 1)
+    Block 0 cell size :
+        i : 0.056331725 .. 0.0056331725
+        j : 0.0007578623 .. 0.07578623
+        k : 0 .. 0
+
+    Block 1 cell size :
+        i : 0.0045812285 .. 0.0045812285
+        j : 0.0007578623 .. 0.07578623
+        k : 0 .. 0
+
+    Block 2 cell size :
+        i : 0.0044444444 .. 0.0044444444
+        j : 0.00071996919 .. 0.071996919
+        k : 0.0043619387 .. 0.0043619387
+
+    Block 3 cell size :
+        i : 0.0050888261 .. 0.050888261
+        j : 0.00071996919 .. 0.071996919
+        k : 0.0043619387 .. 0.0043619387
+
+    Block 4 cell size :
+        i : 0.0050888261 .. 0.050888261
+        j : 0.0033333333 .. 0.0033333333
+        k : 0 .. 0
+
+No patch pairs to merge
+
+Writing polyMesh with 0 cellZones
+----------------
+Mesh Information
+----------------
+  boundingBox: (-1 0 -0.043619387) (1.9 0.99904822 0.043619387)
+  nPoints: 27900
+  nCells: 13725
+  nFaces: 55065
+  nInternalFaces: 27165
+----------------
+Patches
+----------------
+  patch 0 (start: 27165 size: 60) name: inlet
+  patch 1 (start: 27225 size: 75) name: outlet
+  patch 2 (start: 27300 size: 210) name: farfield
+  patch 3 (start: 27510 size: 45) name: nose
+  patch 4 (start: 27555 size: 45) name: afterbody
+  patch 5 (start: 27600 size: 15) name: base
+  patch 6 (start: 27615 size: 13725) name: wedgeMinus
+  patch 7 (start: 41340 size: 13725) name: wedgePlus
+  patch 8 (start: 55065 size: 0) name: axis
+
+End
+

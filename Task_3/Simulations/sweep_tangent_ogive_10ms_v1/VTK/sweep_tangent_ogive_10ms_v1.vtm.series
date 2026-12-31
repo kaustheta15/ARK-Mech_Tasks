@@ -1,0 +1,6 @@
+{
+  "file-series-version" : "1.0",
+  "files" : [
+    { "name" : "sweep_tangent_ogive_10ms_v1_2000.vtm", "time" : 2000 }
+  ]
+}

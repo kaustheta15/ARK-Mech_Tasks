@@ -1,0 +1,49 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object controlDict;
+}
+application rhoSimpleFoam;
+startFrom startTime;
+startTime 0;
+stopAt endTime;
+endTime 2000;
+deltaT 1;
+writeControl timeStep;
+writeInterval 100;
+purgeWrite 2;
+writeFormat ascii;
+writePrecision 8;
+runTimeModifiable false;
+functions
+{
+    surfaceForces
+    {
+        type forces;
+        libs ("libforces.so");
+        patches (nose);
+        p p;
+        U U;
+        rho rho;
+        pRef 101325;
+        CofR (0 0 0);
+        writeFields false;
+        log true;
+        executeControl timeStep;
+        executeInterval 20;
+        writeControl timeStep;
+        writeInterval 20;
+    }
+    nearWall
+    {
+        type yPlus;
+        libs (fieldFunctionObjects);
+        log true;
+        executeControl timeStep;
+        executeInterval 100;
+        writeControl timeStep;
+        writeInterval 100;
+    }
+}

@@ -1,0 +1,20 @@
+{
+  "case": "baseline_1p5mm",
+  "cad_volume_mm3": 13800.071164495346,
+  "mass_g": 15.870081839169648,
+  "nodes": 32196,
+  "quadratic_tets": 19567,
+  "fixed_nodes": 212,
+  "loaded_nodes": 417,
+  "load_area_mm2": 157.0790471900075,
+  "expected_area_mm2": 157.07963267948966,
+  "summed_force_N": 99.99999999999973,
+  "chordal_volume_mm3": 13647.212225334224,
+  "material": "Ensinger TECAMID 66 natural, representative grade",
+  "modulus_MPa": 3500,
+  "poisson_ratio": 0.39,
+  "poisson_assumption": true,
+  "density_kg_m3": 1150,
+  "nominal_yield_MPa": 84,
+  "nonlinear_geometry": true
+}

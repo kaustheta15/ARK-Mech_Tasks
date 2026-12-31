@@ -1,0 +1,48 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2606                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _481094f-20260618 OPENFOAM=2606 version=2606
+Arch   : "LSB;label=32;scalar=64"
+Exec   : foamToVTK -latestTime
+Date   : Dec 27 2026
+Time   : 16:41:35
+Host   : ROG-Strix-G16
+PID    : 1741
+I/O    : uncollated
+Case   : /home/kaustabh/ARK_CFD/diagnostic.zT7URd
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+
+--> FOAM Warning : allowSystemOperations : Allowing user-supplied system call operations.
+                   This can be a security risk if running untrusted cases
+                   through e.g. 'coded' on-the-fly-compilation functionality.
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Initial memory 126472 kB
+Create mesh for time = 2000
+
+VTK mesh topology: 0.05 s, 139396 kB
+Time: 2000
+    volScalar    : T alphat k nut omega p rho
+    volVector    : U
+    Internal  : "VTK/diagnostic.zT7URd_2000/internal.vtu"
+    Boundary  : "VTK/diagnostic.zT7URd_2000/boundary/inlet.vtp"
+    Boundary  : "VTK/diagnostic.zT7URd_2000/boundary/outlet.vtp"
+    Boundary  : "VTK/diagnostic.zT7URd_2000/boundary/farfield.vtp"
+    Boundary  : "VTK/diagnostic.zT7URd_2000/boundary/nose.vtp"
+    Boundary  : "VTK/diagnostic.zT7URd_2000/boundary/afterbody.vtp"
+    Boundary  : "VTK/diagnostic.zT7URd_2000/boundary/base.vtp"
+    Boundary  : "VTK/diagnostic.zT7URd_2000/boundary/wedgeMinus.vtp"
+    Boundary  : "VTK/diagnostic.zT7URd_2000/boundary/wedgePlus.vtp"
+Wrote in 0.14 s, 173308 kB
+
+End: 0.19 s, 174852 kB (peak)
+

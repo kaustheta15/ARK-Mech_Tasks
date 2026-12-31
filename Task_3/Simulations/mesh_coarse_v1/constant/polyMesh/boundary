@@ -1,0 +1,83 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2606                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       polyBoundaryMesh;
+    location    "constant/polyMesh";
+    object      boundary;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+9
+(
+    inlet
+    {
+        type            patch;
+        nFaces          60;
+        startFace       27165;
+    }
+    outlet
+    {
+        type            patch;
+        nFaces          75;
+        startFace       27225;
+    }
+    farfield
+    {
+        type            patch;
+        nFaces          210;
+        startFace       27300;
+    }
+    nose
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          45;
+        startFace       27510;
+    }
+    afterbody
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          45;
+        startFace       27555;
+    }
+    base
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          15;
+        startFace       27600;
+    }
+    wedgeMinus
+    {
+        type            wedge;
+        inGroups        1(wedge);
+        nFaces          13725;
+        startFace       27615;
+    }
+    wedgePlus
+    {
+        type            wedge;
+        inGroups        1(wedge);
+        nFaces          13725;
+        startFace       41340;
+    }
+    axis
+    {
+        type            empty;
+        inGroups        1(empty);
+        nFaces          0;
+        startFace       55065;
+    }
+)
+
+// ************************************************************************* //

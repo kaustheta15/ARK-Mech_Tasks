@@ -1,0 +1,49 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    object k;
+}
+
+dimensions [0 2 -2 0 0 0 0];
+internalField uniform 1.815;
+boundaryField
+{
+    inlet
+    {
+        type fixedValue; value uniform 1.815;
+    }
+    outlet
+    {
+        type inletOutlet; inletValue uniform 1.815; value uniform 1.815;
+    }
+    farfield
+    {
+        type fixedValue; value uniform 1.815;
+    }
+    nose
+    {
+        type kqRWallFunction; value uniform 1.815;
+    }
+    afterbody
+    {
+        type kqRWallFunction; value uniform 1.815;
+    }
+    base
+    {
+        type kqRWallFunction; value uniform 1.815;
+    }
+    wedgeMinus
+    {
+        type wedge;
+    }
+    wedgePlus
+    {
+        type wedge;
+    }
+    axis
+    {
+        type empty;
+    }
+}

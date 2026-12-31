@@ -1,0 +1,6 @@
+{
+  "file-series-version" : "1.0",
+  "files" : [
+    { "name" : "profile_ellipsoidal_fine_v2_2000.vtm", "time" : 2000 }
+  ]
+}
